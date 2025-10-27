@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Units - La Fontaine Lagoon</title>
+  <link rel="stylesheet" href="../css/en-diffs.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    :root {
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Tajawal", sans-serif;
+    }
+
+    body {
+      background: var(--light-bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    header {
+      background: #fff;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 500;
+      margin: 0 10px;
+      transition: color .3s;
+    }
+
+    nav a:hover {
+      color: var(--brand);
+    }
+
+    .logo {
+      font-weight: 800;
+      font-size: 20px;
+      color: var(--brand);
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url('assets/hero-units.jpg') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 90px 20px;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 17px;
+      color: #e9e9e9;
+    }
+
+    .intro {
+      max-width: 900px;
+      margin: 60px auto 40px;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .intro h2 {
+      color: var(--brand);
+      font-size: 26px;
+      margin-bottom: 12px;
+    }
+
+    .intro p {
+      color: var(--muted);
+    }
+
+    .units {
+      max-width: 1100px;
+      margin: 40px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: var(--radius);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+      transition: transform .3s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+    }
+
+    .card video {
+      width: 100%;
+      height: 480px;
+      object-fit: cover;
+      display: block;
+      background: #000;
+    }
+
+    .card-content {
+      padding: 18px;
+    }
+
+    .card-content h3 {
+      font-size: 20px;
+      color: var(--brand);
+      margin-bottom: 8px;
+    }
+
+    .card-content p {
+      font-size: 15px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .card-content a {
+      display: inline-block;
+      background: var(--brand);
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: background .3s;
+    }
+
+    .card-content a:hover {
+      background: #004d6a;
+    }
+
+    .features {
+      background: #fff;
+      margin-top: 60px;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .features h2 {
+      color: var(--brand);
+      font-size: 24px;
+      margin-bottom: 24px;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .feature {
+      background: var(--light-bg);
+      border-radius: var(--radius);
+      padding: 16px;
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    .book {
+      text-align: center;
+      margin: 60px 0 80px;
+    }
+
+    .book a {
+      display: inline-block;
+      background: var(--brand);
+      color: white;
+      text-decoration: none;
+      padding: 14px 30px;
+      border-radius: 10px;
+      font-size: 17px;
+      font-weight: 700;
+      transition: background .3s;
+    }
+
+    .book a:hover {
+      background: #004d6a;
+    }
+
+    footer {
+      background: #fff;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: var(--muted);
+      border-top: 1px solid #eee;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">La Fontaine Lagoon</div>
+      <div>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Resort</a>
+        <a href="services.html">Services</a>
+        <a href="units.html" style="color:var(--brand);">Units</a>
+        <a href="membership.html">Memberships</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Residential Units</h1>
+    <p>Comfortable spaces, sea views, and a complete stay experience</p>
+  </section>
+
+  <section class="intro">
+    <h2>Stay that combines comfort and luxury</h2>
+    <p>
+      La Fontaine Lagoon Resort offers a variety of units to suit all needs —
+      from spacious family villas to cozy small apartments. Each unit is designed to provide maximum comfort and privacy
+      with a sea view and full facilities.
+    </p>
+  </section>
+
+  <section class="units">
+    <div class="card">
+      <video src="villa-with-pool.mp4" loop autoplay></video>
+      <div class="card-content">
+        <h3>5-Bedroom Villa with Pool</h3>
+        <p>Luxury villa with 5 bedrooms and 4 bathrooms, private pool and stunning sea view. Perfect for families and
+          privacy lovers.</p>
+        <a href="#">Book Now</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <video src="small-apartment.mp4" loop autoplay></video>
+      <div class="card-content">
+        <h3>Room, Living Area & Bathroom</h3>
+        <p>Comfortable and elegant unit suitable for short stays or couples seeking tranquility, with a beautiful pool
+          view.</p>
+        <a href="#">Book Now</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <video src="villa-upper.mp4" loop autoplay></video>
+      <div class="card-content">
+        <h3>5-Bedroom Upper Villa without Pool</h3>
+        <p>Combines spaciousness and family comfort with a wonderful view and peaceful atmosphere, ideal for long
+          holidays.</p>
+        <a href="#">Book Now</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <h2>Unit Facilities</h2>
+    <div class="features-grid">
+      <div class="feature">📶 Free Internet</div>
+      <div class="feature">🛋️ Spacious Living Room</div>
+      <div class="feature">🍳 Fully Equipped Kitchen</div>
+      <div class="feature">☕ Hospitality Amenities</div>
+      <div class="feature">🧺 Daily Cleaning Service</div>
+      <div class="feature">🚗 Private Parking</div>
+    </div>
+  </section>
+
+  <section class="book">
+    <a href="https://wa.me/966546190052" target="_blank">Book & Inquire via WhatsApp</a>
+  </section>
+
+  <footer>
+    © 2025 La Fontaine Lagoon - All rights reserved
+  </footer>
+
+</body>
+
+</html>
