@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>معرض صور</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+  padding: 30px;
+  font-family: sans-serif;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-auto-rows: 200px;
+  gap: 10px;
+}
+
+.gallery-item {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gallery-item.big {
+  grid-column: span 3;
+  grid-row: span 2;
+}
+
+.gallery-item.wide {
+  grid-column: span 3;
+}
+
+.gallery-item.tall {
+  grid-row: span 2;
+}
+
+@media (max-width: 1024px) {
+  .gallery {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+  </style>
+</head>
+<body>
+  <h1>معرض الصور</h1>
+
+  <div class="gallery">
+    <div class="gallery-item tall"><img src="./assets/images/resort-photos/DSC_1307.jpg" alt=""></div>
+    <div class="gallery-item tall"><img src="./assets/images/resort-photos/DSC_1278.jpg" alt=""></div>
+    <div class="gallery-item wide"><img src="./assets/images/resort-photos/DSC_1278.jpg" alt=""></div>
+    <div class="gallery-item big tall"><img src="./assets/images/resort-photos/DSC_1280.jpg" alt=""></div>
+    <div class="gallery-item"><img src="./assets/images/resort-photos/DSC_1285.jpg" alt=""></div>
+    <div class="gallery-item tall"><img src="./assets/images/resort-photos/DSC_1305.jpg" alt=""></div>
+    <div class="gallery-item big"><img src="./assets/images/resort-photos/DSC_1292.jpg" alt=""></div>
+    <div class="gallery-item"><img src="./assets/images/resort-photos/DSC_1293.jpg" alt=""></div>
+    <div class="gallery-item wide"><img src="./assets/images/resort-photos/DSC_1265.jpg" alt=""></div>
+    <div class="gallery-item wide"><img src="./assets/images/resort-photos/DSC_1300.jpg" alt=""></div>
+    <div class="gallery-item wide"><img src="./assets/images/resort-photos/DSC_1302.jpg" alt=""></div>
+    <div class="gallery-item wide"><img src="./assets/images/resort-photos/DSC_1313.jpg" alt=""></div>
+    <div class="gallery-item big"><img src="./assets/images/resort-photos/DSC_1306.jpg" alt=""></div>
+    <div class="gallery-item big"><img src="./assets/images/resort-photos/DSC_1308.jpg" alt=""></div>
+    <div class="gallery-item big"><img src="./assets/images/resort-photos/DSC_1306.jpg" alt=""></div>
+    <div class="gallery-item tall"><img src="./assets/images/resort-photos/DSC_1315.jpg" alt=""></div>
+  </div>
+
+</body>
+</html>
