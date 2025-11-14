@@ -9,26 +9,7 @@
 }
 html {
     scroll-behavior: smooth;
-    scroll-padding: 150px;
-}
-@media (min-width: 760px) {
-    /* .booking-form label.inline {
-        display: inline-flex;
-        align-items: center;
-    }
-    .booking-form .two-col {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 12px;
-    } */
-}
-@media (max-width: 520px) {
-    /* .booking-form {
-        padding: 14px;
-    }
-    .spacialTitle {
-        font-size: clamp(20px, 4vw, 32px);
-    } */
+    scroll-padding-top: 50px;
 }
 a {
     text-decoration: none;
@@ -39,6 +20,10 @@ ul {
 }
 main {
     min-height: 100vh;
+    margin-top: 50px;
+}
+section {   
+    padding: var(--section-padding) 0;
 }
 @media (max-width: 768px) {
     * {
@@ -75,16 +60,12 @@ main {
     --bg-dark: #043c5a;
     --bg-gradient: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
     --text-main: #2b2b2b;
+    --text-sec: #6b7280;
     --main-radius : 6px;
     --section-padding: 50px;
     --transition-duration: 0.3s;
     --btn-primary-hover: #00577a;
     --btn-accent-hover: #cc9a44;
-    /* --btn-secondary-bg: transparent;
-    --btn-secondary-text: var(--accent);
-    --btn-secondary-border: var(--accent);
-    --btn-secondary-hover-bg: var(--accent);
-    --btn-secondary-hover-text: #ffffff; */
 }
 .showTheElements {
     opacity: 1 !important;
@@ -123,6 +104,10 @@ main {
 header {
     background-color: var(--primary);
     height: 50px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 10000000;
 }
 header .container {
     display: flex;
@@ -175,18 +160,11 @@ header :is(.check-menu,.menu,#choose-menu,.choose-menu,.menu-links) {
         transition: 0.25s;
     }
     header .check-menu:checked + .menu > span:nth-child(2) {
-        transform: translateX(150%);
         opacity: 0;
     }
     header .check-menu:checked + .menu > span:not(:nth-child(2)) {
         background-color: #FF4500;
     }
-    header .check-menu:checked + .menu > span:nth-child(1) {
-        transform: translateY(10px) rotate(135deg);
-    }
-    header .check-menu:checked + .menu > span:nth-child(3) {
-        transform: translateY(-11px) rotate(-135deg);
-    }   
     header .container .homePageMenu {
         display: none;
     }
@@ -195,23 +173,14 @@ header :is(.check-menu,.menu,#choose-menu,.choose-menu,.menu-links) {
         flex-direction: column;
         position: absolute;
         top: 100%;
-        right: 0;
         width: 300px;
         max-width: 90%;
         z-index: 10;
-        border-radius: 0 0 50px 0;
         background-color: #054a6573;
-        background: linear-gradient(
-            to left,
-            #054a65cf 50%,
-            transparent
-        );
     }
     header .container .homePageMenu > :is(a,label.choose-menu) {
         color: white;
-        padding: 20px 50px 20px 20px;
         border-bottom: 1px solid white;
-        border-radius: 50px 0;
     }
     header .homePageMenu :is(label.choose-menu,.menu-links) {
         display: block !important;
@@ -229,9 +198,7 @@ header :is(.check-menu,.menu,#choose-menu,.choose-menu,.menu-links) {
     }
     header .homePageMenu .menu-links a {
         color: white;
-        padding-right: 50px;
         border-bottom: 1px solid white;
-        border-radius: 50px 0;
         display: flex;
         align-items: center;
         height: 0;
@@ -294,6 +261,7 @@ footer p.description + p {
 }
 footer .social-links {
     margin: 10px 0;
+    text-align: center;
 }
 footer a {
     color: white;
@@ -331,9 +299,6 @@ footer ul.nav-links li {
     transition: var(--transition-duration) !important;
     list-style-position: inside;
 }
-footer ul.nav-links li:hover {
-    transform: translate(-10px);
-}
 @media (max-width:767px) {
     footer ul.nav-links {
         gap: 7px;
@@ -349,6 +314,9 @@ footer ul:has(.numbers) {
     grid-template-columns: auto auto;
     justify-items: center;
     row-gap: 30px;
+}
+footer ul:has(.numbers) i {
+	padding: 10px;
 }
 footer ul:has(.numbers) li {
     width: fit-content;
@@ -380,7 +348,7 @@ footer li .Language-switch {
 footer .Copyright {
     text-align: center;
     padding: 20px 0;
-    border-top: 1px solid #6b7280;
+    border-top: 1px solid var(--text-sec);
 }
 footer .Copyright p {
     padding-bottom: 10px;
