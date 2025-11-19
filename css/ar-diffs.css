@@ -1,3 +1,12 @@
+.memberships .memberships-card .priceing-info .price span:first-of-type {
+    top: -5px;
+    right: -25px;
+}
+.memberships .memberships-card .priceing-info .price span:last-of-type {
+    left: -5px;
+    right: auto;
+    bottom: -10px;
+}
 :where(.units,.events,.resort-info) .spacial-Title {
     padding-right: 45px;
 }
