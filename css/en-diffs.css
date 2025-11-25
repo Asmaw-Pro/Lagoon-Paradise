@@ -10,9 +10,6 @@
 		font-size: 25px;
 	}
 }
-.about .sub-about .text {
-    text-align: left;
-}
 footer ul.nav-links li::marker {
     content: "\F101";
 }

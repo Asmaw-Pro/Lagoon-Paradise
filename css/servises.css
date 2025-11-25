@@ -9,6 +9,10 @@
     gap: 20px;
     padding: 20px;  
 }
+.services .container > p.text {
+    margin: -15px;
+    font-size: 17px;
+}
 .services .service-card {
     background: #fff;
     border-radius: 15px;

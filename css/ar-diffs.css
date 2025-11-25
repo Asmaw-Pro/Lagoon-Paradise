@@ -13,9 +13,6 @@
 :where(.units,.events,.resort-info) .spacial-Title img {
     right: 40px;
 }
-.about .sub-about .text {
-    text-align: right;
-}
 footer ul.nav-links li:hover {
     transform: translate(-10px);
 }
