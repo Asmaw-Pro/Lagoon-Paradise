@@ -7,10 +7,10 @@
     right: auto;
     bottom: -10px;
 }
-:where(.units,.events,.resort-info,.wrap) .spacial-Title {
+:where(.units,.events,.resort-info,.memberships,.restorunt-menu,.wrap) .spacial-Title {
     padding-right: 45px;
 }
-:where(.units,.events,.resort-info,.wrap) .spacial-Title img {
+:where(.units,.events,.resort-info,.memberships,.restorunt-menu,.wrap) .spacial-Title img {
     right: 40px;
 }
 footer ul.nav-links li:hover {
