@@ -1,25 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us — Lagoon Paradise Resort</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Now — Lagoon Paradise Resort</title>
     <link rel="icon" href="../assets/images/logo.jpg" type="image/png">
-    <meta name="description" content="Get in touch with Lagoon Paradise Resort at Durrat Al Arous. Contact us for reservations, inquiries, and information about our luxury accommodations, services, and special offers.">
-    <meta name="keywords" content="Contact Lagoon Paradise, Durrat Al Arous resort contact, Jeddah resort booking, Red Sea resort inquiry, Saudi vacation contact">
+    <meta name="description" content="Book your stay at Lagoon Paradise Resort in Durrat Al Arous. Reserve units, choose dates and add-ons, and confirm your beachfront accommodation with our team.">
+    <meta name="keywords" content="book, reservation, Lagoon Paradise booking, Durrat Al Arous booking, resort reservations, Jeddah beach resort">
     <meta http-equiv="Content-Language" content="en">
     <meta name="robots" content="index, follow">
-    <meta property="og:title" content="Contact Us — Lagoon Paradise Resort">
-    <meta property="og:description" content="Get in touch with Lagoon Paradise Resort. We're here to help with your booking and inquiries.">
-    <meta property="og:image" content="../assets/images/logo.jpg">
+    <meta property="og:title" content="Book Now — Lagoon Paradise Resort">
+    <meta property="og:description" content="Reserve your stay at Lagoon Paradise Resort. Choose dates, units and packages for an unforgettable beachfront experience.">
+    <meta property="og:image" content="../assets/images/no-background-logo.png">
     <meta property="og:type" content="website">
-
+    <meta property="og:site_name" content="Lagoon Paradise Resort">
     <link rel="preconnect" href="https://fonts.gstatic.com">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/normalize.css">
     <link rel="stylesheet" href="../css/main.css">
-    <link rel="stylesheet" href="../css/contact-us.css">
+    <link rel="stylesheet" href="../css/Booking-form.css">
     <link rel="stylesheet" href="../css/en-diffs.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
@@ -41,7 +41,7 @@
                 <a href="./units.html">Units</a>
                 <a href="./servises.html">Services</a>
                 <a href="./memberships.html">Club Memberships</a>
-                <a href="./contact-us.html">Contact Us</a>
+                <a href="./Booking-form.html">Book Now</a>
                 <input type="checkbox" id="choose-menu">
                 <label class="choose-menu" for="choose-menu">Menu <i class="fa-solid fa-angle-down"></i></label>
                 <div class="menu-links">
@@ -53,7 +53,53 @@
         </div>
     </header>
     <main>
+        <section class="booking-section" id="booking">
+            <div class="container">
+                <h2 class="spacial-Title">
+                    <img src="../assets/images/no-background-logo.png" alt="Lagoon Paradise Logo">
+                    Booking Request Form
+                </h2>
+                <p>Please fill in the following details accurately. Submitting this form is not a binding contract; it is subject to review and approval by Lagoon Paradise Resort management.</p>
+                <form id="bookingForm" class="booking-form" novalidate>
+                    <fieldset>
+                        <legend>Applicant information</legend>
+                        <label>Full name <input name="fullName" type="text" placeholder="Full name" required></label>
+                        <label>ID / Iqama number <input name="idNumber" type="text" placeholder="ID or Iqama number" required></label>
+                        <label>Mobile number <input name="mobile" type="tel" placeholder="Example: 9665XXXXXXXX" required></label>
+                        <label>Date of birth <input name="dob" type="date"></label>
+                        <div class="radio-row">
+                            <span>Gender</span>
+                            <label class="inline"><input name="gender" type="radio" value="male" required> Male</label>
+                            <label class="inline"><input name="gender" type="radio" value="female"> Female</label>
+                        </div>
+                        <label>Nationality (optional) <input name="nationality" type="text" placeholder="Nationality"></label>
+                        <label>Number of family members <input name="familyCount" type="number" min="1" placeholder="Number of members" required></label>
+                    </fieldset>
 
+                    <fieldset>
+                        <legend>Stay details</legend>
+                        <label>Requested unit type
+                            <select name="unitType">
+                                <option value="">-- Choose --</option>
+                                <option>5-bedroom villa with pool</option>
+                                <option>5-bedroom upper villa (without pool)</option>
+                                <option>1-bedroom apartment</option>
+                                <option>Studio apartment</option>
+                            </select>
+                        </label>
+                        <label>Arrival date <input name="arrivalDate" type="date"></label>
+                        <label>Number of nights <input name="nights" type="number" min="1"></label>
+                        <label class="full">Additional notes <textarea name="notes" rows="3" placeholder="Notes or special requests"></textarea></label>
+                        <p class="small-note">Please note: Visitors are limited to family groups. A refundable security deposit is payable in cash upon arrival.</p>
+                    </fieldset>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">Submit Booking Request</button>
+                        <div id="bookingResult" class="booking-result" role="status" aria-live="polite"></div>
+                    </div>
+                </form>
+            </div>
+        </section>
     </main>
   <footer id="footer">
         <div class="container">                
@@ -90,7 +136,7 @@
                 <ul class="nav-links">
                     <li><a href="./restorunt-menu.html">Restaurant Menu</a></li>
                     <li><a href="./coffee-menu.html">Cafe Menu</a></li>
-                    <li><a href="./contact-us.html">Contact Us</a></li>
+                    <li><a href="./Booking-form.html">Book Now</a></li>
                     <li><a href="./gallery.html">Gallery</a></li>
                 </ul>
             </div>
@@ -112,7 +158,7 @@
                     </a>
                 </li>
                 <li>
-                    <a class="Language-switch" href="../ar/contact-us.html">
+                    <a class="Language-switch" href="../ar/Booking-form.html">
                         العربية
                     </a>
                 </li>

@@ -273,7 +273,7 @@ footer .social-links a:first-child:hover {
 }
 footer .social-links a:nth-child(2):hover {
     background: #000;
-    color: #fff;
+    color: #000;
     text-shadow: 
         -1.5px -1.5px 0 #FF0050,
         1.5px 1.5px 0 #00F2EA;
@@ -285,6 +285,12 @@ footer .social-links a:nth-child(3):hover {
 footer .social-links a:nth-child(4):hover {
     background: #fffc00;
     color: #000;
+}
+footer .social-links a i {
+    transition: var(--transition-duration);
+}
+footer .social-links a:hover i {
+    transform: scale(1.1);
 }
 /* #endregion Change the background of the icons when hovering */
 footer .social-links a {

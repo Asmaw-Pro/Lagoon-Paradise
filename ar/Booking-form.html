@@ -1,25 +1,25 @@
 <!DOCTYPE html>
 <html lang="ar">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>تواصل معنا — منتجع لاجون برادايس</title>
     <link rel="icon" href="../assets/images/logo.jpg" type="image/png">
-    <meta name="description" content="تواصل مع منتجع لاجون برادايس في درة العروس. راسلنا للحجوزات، الاستفسارات، ولمعرفة عروضنا وخدماتنا الفندقية الفاخرة.">
-    <meta name="keywords" content="تواصل مع لاجون برادايس, درة العروس, حجز منتجع, استفسار منتجع جدة, البحر الأحمر, عطلة السعودية">
+    <meta name="description" content="قدم طلب حجز إقامتك في منتجع لاجون برادايس بدرة العروس. اختر الوحدة، التواريخ والإضافات، وسيتواصل فريقنا لتأكيد الحجز وتوفير كافة التفاصيل.">
+    <meta name="keywords" content="حجز, طلب حجز, حجز منتجع, لاجون برادايس حجز, درة العروس حجز, منتجع جدة حجز">
     <meta http-equiv="Content-Language" content="ar">
     <meta name="robots" content="index, follow">
-    <meta property="og:title" content="تواصل معنا — منتجع لاجون برادايس">
-    <meta property="og:description" content="تواصل مع منتجع لاجون برادايس. نحن هنا للمساعدة في الحجز والإجابة على استفساراتك.">
-    <meta property="og:image" content="../assets/images/logo.jpg">
+    <meta property="og:title" content="نموذج طلب الحجز — منتجع لاجون برادايس">
+    <meta property="og:description" content="احجز الآن في منتجع لاجون برادايس — اختر الوحدة، التواريخ والإضافات وسنتواصل معك لتأكيد الحجز.">
+    <meta property="og:image" content="../assets/images/no-background-logo.png">
     <meta property="og:type" content="website">
-
+    <meta property="og:site_name" content="منتجع لاجون برادايس">
     <link rel="preconnect" href="https://fonts.gstatic.com">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/normalize.css">
     <link rel="stylesheet" href="../css/main.css">
-    <link rel="stylesheet" href="../css/contact-us.css">
+    <link rel="stylesheet" href="../css/Booking-form.css">
     <link rel="stylesheet" href="../css/ar-diffs.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
@@ -41,7 +41,7 @@
                 <a href="./units.html">الوحدات</a>
                 <a href="./servises.html">خدماتنا</a>
                 <a href="./memberships.html">عضويات النادي</a>
-                <a href="./contact-us.html">تواصل معنا</a>
+                <a href="./Booking-form.html">تواصل معنا</a>
                 <input type="checkbox" id="choose-menu">
                 <label class="choose-menu" for="choose-menu">المنيو <i class="fa-solid fa-angle-down"></i></label>
                 <div class="menu-links">
@@ -52,8 +52,63 @@
             </div>
         </div>
     </header>
-    <main>    
+    <main>
+        <section class="booking-section" id="booking">
+            <div class="container">
+                <h2 class="spacial-Title">
+                    <img src="../assets/images/no-background-logo.png">
+                    نموذج طلب الحجز
+                </h2>
+                <p>يرجى تعبئة
+                    البيانات التالية بدقة، علمًا أن تقديم هذا النموذج لا يُعد عقدًا ملزمًا، وإنما يخضع
+                    للمراجعة والموافقة من إدارة منتجع لاجون برادايس.</p>
+                <form id="bookingForm" class="booking-form" novalidate>
+                    <fieldset>
+                        <legend>بيانات المتقدم</legend>
+                        <label>الاسم الكامل <input name="fullName" type="text" placeholder="الاسم الكامل" required></label>
+                        <label>رقم الهوية / الإقامة <input name="idNumber" type="text" placeholder="رقم الهوية أو الإقامة"
+                                required></label>
+                        <label>رقم الجوال <input name="mobile" type="tel" placeholder="مثال: 9665XXXXXXXX" required></label>
+                        <label>تاريخ الميلاد <input name="dob" type="date"></label>
+                        <div class="radio-row">
+                            <span>الجنس</span>
+                            <label class="inline"><input name="gender" type="radio" value="ذكر" required>
+                                ذكر</label>
+                            <label class="inline"><input name="gender" type="radio" value="أنثى">
+                                أنثى</label>
+                        </div>
+                        <label>الجنسية (اختياري) <input name="nationality" type="text" placeholder="الجنسية"></label>
+                        <label>عدد أفراد العائلة <input name="familyCount" type="number" min="1" placeholder="عدد الأفراد"
+                                required></label>
+                    </fieldset>
 
+                    <fieldset>
+                        <legend>تفاصيل الإقامة</legend>
+                        <label>نوع الوحدة المطلوبة
+                            <select name="unitType">
+                                <option value="">-- اختر --</option>
+                                <option>فيلا 5 غرف بمسبح</option>
+                                <option>فيلا 5 غرف علوي بدون مسبح</option>
+                                <option>شقة غرفة وصالة</option>
+                                <option>شقة استوديو</option>
+                            </select>
+                        </label>
+                        <label>تاريخ الوصول <input name="arrivalDate" type="date"></label>
+                        <label>عدد الليالي <input name="nights" type="number" min="1"></label>
+                        <label class="full">ملاحظات إضافية <textarea name="notes" rows="3"
+                                placeholder="ملاحظات أو طلبات خاصة"></textarea></label>
+                        <p class="small-note">يرجى من الزوار الالتزام بدخول العائلات فقط. يُدفع مبلغ التأمين
+                            نقدًا عند الدخول.</p>
+                    </fieldset>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">إرسال طلب الحجز</button>
+                        <div id="bookingResult" class="booking-result" role="status" aria-live="polite">
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
     </main>
     <footer id="footer">
         <div class="container">                
@@ -90,7 +145,7 @@
                 <ul class="nav-links">
                     <li><a href="./restorunt-menu.html">منيو المطعم</a></li>
                     <li><a href="./coffee-menu.html">منيو الكافيه</a></li>
-                    <li><a href="./contact-us.html">تواصل معنا</a></li>
+                    <li><a href="./Booking-form.html">تواصل معنا</a></li>
                     <li><a href="./gallery.html">المعرض</a></li>
                 </ul>
             </div>
@@ -112,7 +167,7 @@
                     </a>
                 </li>
                 <li>
-                    <a class="Language-switch" href="../en/contact-us.html">
+                    <a class="Language-switch" href="../en/Booking-form.html">
                         English
                     </a>
                 </li>
